@@ -2,7 +2,6 @@
 @external("env", "reboot")
 export declare function reboot(): void;
 
-
 // @ts-ignore
 @external("env", "delay")
 export declare function delay(milliseconds: u32): void;

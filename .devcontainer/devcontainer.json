@@ -7,10 +7,7 @@
     "workspaceFolder": "/usr/src/app",
     "customizations": {
         "vscode": {
-            "settings": {},
-            "extensions": [
-                "battlelinegames.assemblyscript-lang"
-            ]
+            "settings": {}
         }
     },
     "mounts": [

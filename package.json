@@ -1,0 +1,6 @@
+{
+  "name": "flibbert-devcontainer-assemblyscript",
+  "devDependencies": {
+    "assemblyscript": "^0.28.3"
+  }
+}

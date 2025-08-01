@@ -21,7 +21,7 @@ WATCH_DIR="$PWD/src"
 
 echo "🔍  Watching $WATCH_DIR …"
 while inotifywait -q -r -e modify,create,delete "$WATCH_DIR"; do
-  if asc main.ts -o output.wasm --stackSize 3072 --initialMemory 1 --maximumMemory 1 --noAssert --importMemory --exportRuntime; then
+  if asc src/main.ts -o output.wasm --stackSize 3072 --initialMemory 1 --maximumMemory 1 --noAssert --importMemory --exportRuntime; then
     echo "✅  Compilation successful."
   else
     echo "❌  Compilation failed, skipping upload."
